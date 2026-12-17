@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ありがとハウス｜お祝いを記録すると、おうちが育つiPhoneアプリ</title>
+<meta name="description" content="出産祝い、結婚祝い、お年玉。だれから何をもらったかを記録すると、ドット絵のおうちが育つiPhoneアプリです。お返しの予定日もお知らせします。">
+<meta property="og:title" content="ありがとハウス｜お祝いを記録すると、おうちが育つ">
+<meta property="og:description" content="だれから、いくらもらったか。記録しておけば、ずっとわかる。">
+<meta property="og:type" content="website">
+<link rel="icon" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="sky">
+  <nav class="bar wrap">
+    <a class="brand" href="index.html"><img src="img/icon.png" width="44" height="44" alt="">ありがとハウス</a>
+    <a href="#faq">質問</a>
+    <a href="#contact">お問い合わせ</a>
+  </nav>
+  <div class="wrap hero">
+    <div class="lead">
+      <h1><span>出産祝い、</span><span>誰から</span><span>いくらもらったか</span><span>覚えてますか？</span></h1>
+      <p>もらったお祝いを記録すると、ドット絵のおうちが育つiPhoneアプリです。だれから何をもらったか、数年たってもすぐわかります。</p>
+      <p class="soon">App Storeで、もうすぐ公開</p>
+    </div>
+    <div class="demo">
+      <canvas id="room" width="96" height="72" role="img" aria-label="家族が歩いているドット絵の部屋"></canvas>
+      <div class="record">
+        <p id="log" aria-live="polite"></p>
+        <button id="add" type="button">お祝いを記録してみる</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="wrap rows">
+    <article>
+      <div class="shot"><img src="img/gifts.png" width="630" height="1080" alt="お祝いの一覧の画面。だれから、何を、いつもらったかが年ごとに並んでいる" loading="lazy"></div>
+      <div>
+        <h2>友達の番が来ても、あわてない</h2>
+        <p>「この子、私のときいくら包んでくれたっけ？」と思ったら、名前と金額をすぐに見返せます。品物も、写真やメモといっしょに残せます。</p>
+      </div>
+    </article>
+    <article>
+      <div class="shot"><img src="img/thanks.png" width="630" height="1080" alt="お返しリストの画面。まだ、おくった、おくらない、に分かれている" loading="lazy"></div>
+      <div>
+        <h2>お返し、まだの人がわかる</h2>
+        <p>「まだ」と「おくった」を分けて見られます。予定日を決めておくと、その日にお知らせが届きます。</p>
+      </div>
+    </article>
+    <article>
+      <div class="shot"><img src="img/map.png" width="630" height="1080" alt="おうちマップの画面。芝生の上に部屋が並び、まだの部屋は雲でかくれている" loading="lazy"></div>
+      <div>
+        <h2>記録するたびに、おうちが育つ</h2>
+        <p>お祝いを1件記録するごとに、家具が1つ届きます。子ども部屋、お庭、キッチン。部屋は少しずつふえて、最後は海の見える別荘まで、ぜんぶで10部屋です。</p>
+      </div>
+    </article>
+    <article>
+      <div class="shot"><img src="img/xmas.png" width="630" height="1080" alt="クリスマスの日のホーム画面。部屋がパーティーの飾りつけになっている" loading="lazy"></div>
+      <div>
+        <h2>誕生日には、家族でパーティー</h2>
+        <p>登録した家族やペットが、部屋の中を歩きます。誕生日やクリスマス、お正月には、部屋がお祝いの飾りつけに変わります。</p>
+      </div>
+    </article>
+  </section>
+
+  <section class="safe">
+    <div class="wrap">
+      <h2>お金と名前の記録だから</h2>
+      <ul>
+        <li>記録は、自分のiPhoneと自分のiCloudの中だけ。開発者も見られません</li>
+        <li>会員登録はいりません</li>
+        <li>広告はありません</li>
+        <li>写真もふくめて、1つのファイルに書き出せます</li>
+      </ul>
+      <p><a href="privacy.html">プライバシーポリシーを読む</a></p>
+    </div>
+  </section>
+
+  <section class="wrap faq" id="faq">
+    <h2>よくある質問</h2>
+    <details><summary>どのiPhoneで使えますか？</summary><p>iOS 18以上のiPhoneで使えます。</p></details>
+    <details><summary>機種を変えても、記録は残りますか？</summary><p>はい。iCloudにサインインしていれば、同じApple Accountの新しいiPhoneで続きから使えます。ファイルに書き出して、読み込むこともできます。</p></details>
+    <details><summary>家族がいなくても使えますか？</summary><p>使えます。家族を登録しなくても記録できるので、ひとり暮らしの方や、お店でいただいたものの記録にも使えます。</p></details>
+    <details><summary>Android版はありますか？</summary><p>今はiPhoneだけです。Android版も作りたいと考えています。</p></details>
+    <details><summary>アプリを消すと、記録はどうなりますか？</summary><p>iCloudを使っていれば、記録はiCloudに残ります。使っていないときは消えてしまうので、先に「せってい」の「データとバックアップ」から書き出してください。</p></details>
+  </section>
+
+  <section class="wrap contact" id="contact">
+    <h2>お問い合わせ</h2>
+    <p>使い方の質問、不具合、ほしい機能は、こちらへお送りください。</p>
+    <ul>
+      <!-- メールが決まったら、ここに足す -->
+      <li>Instagram：<a href="https://www.instagram.com/arigatohouse/">@arigatohouse</a></li>
+      <li>Threads：<a href="https://www.threads.com/@arigatohouse">@arigatohouse</a></li>
+    </ul>
+    <p>お祝いの金額やご家族のお名前は、書かないようにお願いします。不具合のときは、iPhoneの機種とアプリのバージョン（「せってい」のいちばん下）を教えてもらえると助かります。</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>ありがとハウス（Arigato House）</p>
+    <p><a href="privacy.html">プライバシーポリシー / Privacy Policy</a></p>
+  </div>
+</footer>
+<script src="data.js"></script>
+<script src="site.js"></script>
+</body>
+</html>
