@@ -55,3 +55,10 @@ footer{background:var(--grass);border-top:var(--edge);padding-block:28px} footer
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media (max-width:430px){.bar{column-gap:12px} .bar .brand{font-size:17px} .brand img{width:36px;height:36px}}
+.doc .date{color:var(--sub);font-size:15px}
+.toc{background:var(--card);border:var(--edge);padding:14px 20px;margin-top:8px}
+.toc p{font-family:Dot,sans-serif;font-size:18px} .toc ol{margin:6px 0 0;padding-left:1.5em} .toc li{padding:2px 0}
+.doc .item{background:var(--card);border:var(--edge);padding:16px 20px 18px;margin-top:14px;display:grid;gap:8px;scroll-margin-top:12px}
+.doc .item h2{margin:0;text-wrap:pretty;word-break:auto-phrase;display:flex;gap:12px;align-items:baseline}
+.doc .item h2 span{flex:none;background:var(--ink);color:#fff;font-size:15px;min-width:1.8em;text-align:center;padding:0 6px}
+.doc .item ul{margin:0;padding-left:1.3em}
