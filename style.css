@@ -2,7 +2,7 @@
 :root{--ink:#3B2A20;--sub:#6E5340;--paper:#FDF6E3;--card:#fff;--rose:#B8446B;--gold:#F3C94E;--sky:#BFE3F5;--grass:#8CC56A;--edge:3px solid var(--ink)}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.9 "Hiragino Maru Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;line-break:strict}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.9 Dot,"Hiragino Maru Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;line-break:strict}
 .wrap{max-width:1080px;margin:0 auto;padding-inline:20px}
 h1,h2,.brand,button,.soon,summary{font-family:Dot,"Hiragino Maru Gothic ProN",sans-serif;font-weight:400}
 h1,h2{line-height:1.4;margin:0;text-wrap:balance}
